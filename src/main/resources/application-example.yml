@@ -1,0 +1,27 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: ai-chatkit-java
+  ai:
+    deepseek:
+      api-key:
+      chat:
+        options:
+          model: deepseek-chat
+    openai:
+      api-key:
+      base-url:
+      chat:
+        options:
+          model: gpt-4o
+    chat:
+      observations:
+        log-prompt: true
+        log-completion: true
+        include-error-logging: true
+logging:
+  level:
+    org.springframework.ai: DEBUG
+    org.springframework.ai.chat.client: DEBUG
+    org.springframework.ai.chat.model: DEBUG
